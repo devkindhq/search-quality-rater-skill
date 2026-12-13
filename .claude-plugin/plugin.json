@@ -2,7 +2,7 @@
   "name": "search-quality-rater",
   "displayName": "Search Quality Rater",
   "icon": "./.claude-plugin/icon.png",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Evaluate content against Google's Search Quality Rater Guidelines: E-E-A-T, Page Quality, and Needs Met ratings, with structured scoring and cited rationale.",
   "author": {
     "name": "Devkind",
@@ -10,6 +10,9 @@
   },
   "license": "MIT",
   "homepage": "https://devkind.com.au/agent-skills/search-quality-rater",
+  "documentationUrl": "https://devkind.com.au/agent-skills/search-quality-rater",
+  "supportUrl": "https://devkind.com.au/contact",
+  "privacyPolicyUrl": "https://devkind.com.au/privacy-policy",
   "repository": "https://github.com/devkindhq/search-quality-rater-skill",
   "keywords": ["seo", "search-quality-rater", "google", "qrg", "eeat", "e-e-a-t", "needs-met", "content-quality", "claude-skills"]
 }
